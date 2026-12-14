@@ -1,0 +1,15 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.rdp-overlay" path="/org/gnome/shell/extensions/rdp-overlay/">
+    <key name="border-width" type="i">
+      <default>4</default>
+      <range min="1" max="10"/>
+      <summary>Border width</summary>
+      <description>Width of the RDP overlay border in pixels.</description>
+    </key>
+    <key name="border-color" type="s">
+      <default>'rgba(255, 0, 0, 0.65)'</default>
+      <summary>Border color</summary>
+      <description>Color of the RDP overlay border.</description>
+    </key>
+  </schema>
+</schemalist>

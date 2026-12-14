@@ -1,0 +1,9 @@
+{
+  "uuid": "rdp-overlay@czwarta.eu",
+  "name": "RDP Session Overlay",
+  "description": "Displays a visual border during an active RDP session on Wayland",
+  "settings-schema": "org.gnome.shell.extensions.rdp-overlay",
+  "shell-version": ["45", "46", "47", "48"],
+  "version": 3,
+  "url": "https://czwarta.eu"
+}
