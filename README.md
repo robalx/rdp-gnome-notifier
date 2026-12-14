@@ -1,6 +1,6 @@
 # RDP Session Overlay
 
-A GNOME Shell extension that displays a configurable border around the primary monitor during an active GNOME Remote Desktop RDP session on Wayland.
+A GNOME Shell extension that displays a configurable border around the primary monitor during an active GNOME Remote Desktop RDP session on Wayland. Prepared using GH copilot,chatGPT and chat.sakana.ai
 
 ## Features
 
