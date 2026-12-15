@@ -5,7 +5,7 @@ A GNOME Shell extension that displays a configurable border around the primary m
 ## Features
 
 - Detects whether the GNOME Remote Desktop RDP server is enabled.
-- Monitors established TCP connections on the configured RDP port, which defaults to `3389`.
+- Monitors established connections on the configured RDP port, which defaults to `3389`.
 - Displays the border only when the RDP connection and GNOME remote-access session handles are both active.
 - Does not treat local ScreenCast recording as an RDP session.
 - Supports border widths from 1 to 10 pixels.
